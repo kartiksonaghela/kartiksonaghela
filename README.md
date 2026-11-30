@@ -18,7 +18,7 @@
 
 ### About Me 🌐
 
-I’m an AI and machine learning engineer with 5+ years of experience building solutions for real-world problems. I work across agentic AI, generative AI, large language models, retrieval-augmented generation (RAG), and machine learning. I enjoy turning complex challenges into useful, scalable AI systems.
+I’m an AI and machine learning professional with 5+ years of experience building solutions to real-world problems. My work spans machine learning, agentic AI, generative AI, large language models, and retrieval-augmented generation (RAG). I enjoy turning complex challenges into practical systems, from predictive models to multi-agent applications.
 
 ### Professional Highlights 🌟
 
@@ -28,8 +28,32 @@ I’m an AI and machine learning engineer with 5+ years of experience building s
 
 ### Featured Projects 🚀
 
-- **Agentic AI Places Platform** — Built a multi-agent platform for HERE Maps place ADD and UPDATE workflows. It processed 1,000+ tickets with 80–85% workflow accuracy and reduced average manual processing time from 60 to 15 minutes.
-- **WorkspaceAI: Multi-Agent AI Workspace** — Developed a multi-agent workspace for conversational AI, web search, coding assistance, document generation, image generation, and PDF question answering.
+- **Agentic AI Places Platform — HERE Technologies**  
+  Built a multi-agent platform to automate HERE Maps place ADD and UPDATE workflows. The system processes tickets through research, place matching, validation, human approval, execution, and verification. It processed 1,000+ tickets with 80–85% workflow accuracy and reduced average manual processing time from 60 minutes to 15 minutes.
+
+- **WorkspaceAI: Multi-Agent AI Workspace**  
+  Developed a multi-agent workspace for conversational AI, web search, coding assistance, document generation, image generation, and PDF question answering. Built a microservices backend with LangGraph orchestration, RAG-powered document search, Redis and MongoDB Atlas conversation memory, authentication, rate limiting, and Docker.
+
+- **Crop Trend Prediction**  
+  Built a crop price prediction system using Agmarknet data to generate 10-day forecasts across multiple mandis. Applied data preprocessing, feature engineering, and XGBoost, achieving 80% prediction accuracy.
+
+- **Fine-Tuned Llama for Indian Laws**  
+  Fine-tuned a Llama 3.1 model on Indian legal records to support clearer legal question answering and document understanding. Used LoRA and Unsloth for training and vLLM for inference.
+
+- **YouTube Comment Sentiment Analysis**  
+  Built a Chrome extension for real-time sentiment analysis of YouTube comments. Trained an XGBoost classifier using TF-IDF and SMOTE, tracked experiments with MLflow, and achieved an F1 score of 0.82.
+
+- **AI Code Assistant**  
+  Created a VS Code extension for Python code generation using a fine-tuned, 4-bit quantized Phi-3 model with LoRA and Unsloth for local execution.
+
+- **English-to-Hindi Machine Translation**  
+  Implemented a Transformer-based translation model, exploring attention, positional embeddings, and feed-forward layers in PyTorch.
+
+- **BollywoodLyricsGPT**  
+  Trained a GPT-2 model on Bollywood lyrics to generate Hindi lyrics, using a custom dataset and tokenizer.
+
+- **IPL Cricket Data Analysis**  
+  Analyzed IPL data to explore batsman and bowler performance across match situations through visualizations.
 
 ### Tech Stack 🛠️
 
