@@ -20,7 +20,8 @@
 I’m a Data Scientist who loves using AI and machine learning to solve real-world problems. I enjoy turning data into insights and finding creative solutions that make a difference. When I’m not working with data, you can find me exploring new technologies or reading about the latest trends in AI.
 
 ### Professional Highlights 🌟
-- **Data Scientist** - Deep Neura Technologies, Mumbai (2022 - Present)
+- **SR Data Engineer - HERE Technologies,Mumbai(2025-2026)
+- **SR Data Scientist** - Deep Neura Technologies, Mumbai (2022 - 2025)
 - **Jr Data Scientist** - Care Risk Solutions, Mumbai (2021 - 2022)
 
 ### Tech Stack 🛠️
