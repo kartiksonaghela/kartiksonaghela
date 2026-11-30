@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Kartik!
 
-## 🤖 Senior AI Engineer | Agentic AI & Generative AI
+## 🤖 AI & Machine Learning | Agentic AI & Generative AI
 
 📍 **Mumbai**  
 📧 **Email:** [kbs.kartik@gmail.com](mailto:kbs.kartik@gmail.com)  
