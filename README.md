@@ -28,8 +28,8 @@ I’m an AI and machine learning professional with 5+ years of experience buildi
 
 ### Featured Projects 🚀
 
-- **Agentic AI Places Platform — HERE Technologies**  
-  Built a multi-agent platform to automate HERE Maps place ADD and UPDATE workflows. The system processes tickets through research, place matching, validation, human approval, execution, and verification. It processed 1,000+ tickets with 80–85% workflow accuracy and reduced average manual processing time from 60 minutes to 15 minutes.
+- **HERE Places Agent**
+  Built a multi-agent platform to automate HERE Maps place ADD and UPDATE workflows. The workflow processes tickets through research, place matching, validation, human review, execution, and verification. It processed 1,000+ tickets with 90% workflow accuracy and reduced average manual processing time from 60 minutes to 15 minutes.
 
 - **AI Hiring Assistant**  
   Built a plan-and-execute hiring assistant that screens resumes against job requirements, validates candidate scores, updates candidate records, drafts recruiter emails, and returns concise results through FastAPI and Streamlit.
