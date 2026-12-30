@@ -13,7 +13,7 @@
 
 💼 **Portfolio:** [KartikPortfolio](https://kartiksonaghela.github.io/kartik.io/)  
 
-📋 **Resume:** [KartikResume](https://kartiksonaghela.github.io/kartik.io/KartikResume.pdf)
+📋 **Resume:** [KartikResume](https://kartiksonaghela.github.io/kartik.io/KartikResume.pdf?v=319d12a)
 
 
 ### About Me 🌐
